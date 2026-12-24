@@ -8,7 +8,7 @@
 ![](./profile-3d-contrib/profile-night-green.svg)
 -->
 
-<a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amirsojoodi&theme=dark&hide_border=true&" alt="amirsojoodi" /></a>
+<!-- <a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=amirsojoodi&theme=dark&hide_border=true&" alt="amirsojoodi" /></a> -->
 
 <!--
 **amirsojoodi/amirsojoodi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
